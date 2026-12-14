@@ -30,7 +30,7 @@ Une interface DAO unique, une implémentation par phase.
 ├── .gitignore
 └── docs/
     └── phase0/
-        ├── Phase0_Rapport_complet.docx
-        └── Phase0_Mini_rapport_1page.docx
+        ├── Phase0_Rapport_complet.pdf
+        └── Phase0_Mini_rapport_1page.pdf
 ```
 Les dossiers `src/` (code Java) et `benchmark/` seront ajoutés dès la phase 1.
